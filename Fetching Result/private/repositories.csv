@@ -1,0 +1,4 @@
+﻿id,full_name,language,license_spdx,fork,archived,collection_complete
+3019537,linuxmint/cinnamon,JavaScript,GPL-2.0,False,False,True
+5099405,linuxmint/nemo,C,GPL-2.0,False,False,True
+470730648,hyprwm/Hyprland,C++,BSD-3-Clause,False,False,True

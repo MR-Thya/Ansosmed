@@ -1,0 +1,18 @@
+{
+  "url": "https://api.github.com/repos/hyprwm/Hyprland",
+  "fetched_at": "2026-11-15T04:18:49.969429+00:00",
+  "data": {
+    "id": 470730648,
+    "full_name": "hyprwm/Hyprland",
+    "fork": false,
+    "private": false,
+    "archived": false,
+    "language": "C++",
+    "size": 83453,
+    "html_url": "https://github.com/hyprwm/Hyprland",
+    "created_at": "2022-03-16T19:49:13Z",
+    "pushed_at": "2026-11-13T15:20:27Z",
+    "default_branch": "main",
+    "license_spdx": "BSD-3-Clause"
+  }
+}

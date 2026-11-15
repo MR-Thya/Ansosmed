@@ -1,0 +1,706 @@
+{
+  "url": "https://api.github.com/repos/hyprwm/Hyprland/contributors?anon=false&page=1&per_page=100",
+  "fetched_at": "2026-11-15T04:18:55.949251+00:00",
+  "data": [
+    {
+      "id": 43317083,
+      "login": "vaxerski",
+      "type": "User",
+      "location": null,
+      "contributions": 4854
+    },
+    {
+      "id": 36706276,
+      "login": "fufexan",
+      "type": "User",
+      "location": null,
+      "contributions": 381
+    },
+    {
+      "id": 773455,
+      "login": "gulafaran",
+      "type": "User",
+      "location": null,
+      "contributions": 197
+    },
+    {
+      "id": 123664421,
+      "login": "MightyPlaza",
+      "type": "User",
+      "location": null,
+      "contributions": 92
+    },
+    {
+      "id": 41110182,
+      "login": "UjinT34",
+      "type": "User",
+      "location": null,
+      "contributions": 87
+    },
+    {
+      "id": 66577496,
+      "login": "thejch",
+      "type": "User",
+      "location": null,
+      "contributions": 69
+    },
+    {
+      "id": 253168930,
+      "login": "erstarr",
+      "type": "User",
+      "location": null,
+      "contributions": 62
+    },
+    {
+      "id": 73481042,
+      "login": "ikalco",
+      "type": "User",
+      "location": null,
+      "contributions": 58
+    },
+    {
+      "id": 10100765,
+      "login": "Dickby",
+      "type": "User",
+      "location": null,
+      "contributions": 56
+    },
+    {
+      "id": 83010835,
+      "login": "outfoxxed",
+      "type": "User",
+      "location": null,
+      "contributions": 48
+    },
+    {
+      "id": 118117622,
+      "login": "memchr",
+      "type": "User",
+      "location": null,
+      "contributions": 47
+    },
+    {
+      "id": 78690852,
+      "login": "PointerDilemma",
+      "type": "User",
+      "location": null,
+      "contributions": 43
+    },
+    {
+      "id": 44733677,
+      "login": "ThatOneCalculator",
+      "type": "User",
+      "location": null,
+      "contributions": 41
+    },
+    {
+      "id": 11153579,
+      "login": "jbeich",
+      "type": "User",
+      "location": null,
+      "contributions": 39
+    },
+    {
+      "id": 16420574,
+      "login": "Aqa-Ib",
+      "type": "User",
+      "location": null,
+      "contributions": 34
+    },
+    {
+      "id": 57829860,
+      "login": "davc0n",
+      "type": "User",
+      "location": null,
+      "contributions": 32
+    },
+    {
+      "id": 23319866,
+      "login": "kolayne",
+      "type": "User",
+      "location": null,
+      "contributions": 28
+    },
+    {
+      "id": 123550,
+      "login": "andresilva",
+      "type": "User",
+      "location": null,
+      "contributions": 28
+    },
+    {
+      "id": 22872975,
+      "login": "xDarksome",
+      "type": "User",
+      "location": null,
+      "contributions": 27
+    },
+    {
+      "id": 18248986,
+      "login": "fxzzi",
+      "type": "User",
+      "location": null,
+      "contributions": 27
+    },
+    {
+      "id": 40305144,
+      "login": "Kam1k4dze",
+      "type": "User",
+      "location": null,
+      "contributions": 26
+    },
+    {
+      "id": 42657792,
+      "login": "LRitzdorf",
+      "type": "User",
+      "location": null,
+      "contributions": 26
+    },
+    {
+      "id": 34515229,
+      "login": "danielkrupinski",
+      "type": "User",
+      "location": null,
+      "contributions": 26
+    },
+    {
+      "id": 65142096,
+      "login": "sungyoonc",
+      "type": "User",
+      "location": null,
+      "contributions": 25
+    },
+    {
+      "id": 11395853,
+      "login": "viperML",
+      "type": "User",
+      "location": null,
+      "contributions": 25
+    },
+    {
+      "id": 27408637,
+      "login": "ItsOhen",
+      "type": "User",
+      "location": null,
+      "contributions": 23
+    },
+    {
+      "id": 97672521,
+      "login": "littleblack111",
+      "type": "User",
+      "location": null,
+      "contributions": 22
+    },
+    {
+      "id": 85485984,
+      "login": "ElectronicsArchiver",
+      "type": "User",
+      "location": null,
+      "contributions": 21
+    },
+    {
+      "id": 6006498,
+      "login": "PlasmaPower",
+      "type": "User",
+      "location": null,
+      "contributions": 19
+    },
+    {
+      "id": 150595692,
+      "login": "dranull",
+      "type": "User",
+      "location": null,
+      "contributions": 18
+    },
+    {
+      "id": 25911177,
+      "login": "jmanc3",
+      "type": "User",
+      "location": null,
+      "contributions": 17
+    },
+    {
+      "id": 150381094,
+      "login": "B2krobbery",
+      "type": "User",
+      "location": null,
+      "contributions": 17
+    },
+    {
+      "id": 3401272,
+      "login": "myQwil",
+      "type": "User",
+      "location": null,
+      "contributions": 17
+    },
+    {
+      "id": 52804769,
+      "login": "ioanntza22",
+      "type": "User",
+      "location": null,
+      "contributions": 17
+    },
+    {
+      "id": 41426325,
+      "login": "VirtCode",
+      "type": "User",
+      "location": null,
+      "contributions": 16
+    },
+    {
+      "id": 31540351,
+      "login": "sp1ritCS",
+      "type": "User",
+      "location": null,
+      "contributions": 15
+    },
+    {
+      "id": 72016555,
+      "login": "DashieTM",
+      "type": "User",
+      "location": null,
+      "contributions": 14
+    },
+    {
+      "id": 61563764,
+      "login": "JManch",
+      "type": "User",
+      "location": null,
+      "contributions": 13
+    },
+    {
+      "id": 31109099,
+      "login": "nova-nowiz",
+      "type": "User",
+      "location": null,
+      "contributions": 13
+    },
+    {
+      "id": 62766066,
+      "login": "NotAShelf",
+      "type": "User",
+      "location": null,
+      "contributions": 13
+    },
+    {
+      "id": 22642,
+      "login": "zakk4223",
+      "type": "User",
+      "location": null,
+      "contributions": 12
+    },
+    {
+      "id": 4947943,
+      "login": "Dregu",
+      "type": "User",
+      "location": null,
+      "contributions": 12
+    },
+    {
+      "id": 55629891,
+      "login": "diniamo",
+      "type": "User",
+      "location": null,
+      "contributions": 11
+    },
+    {
+      "id": 4633209,
+      "login": "zjeffer",
+      "type": "User",
+      "location": null,
+      "contributions": 11
+    },
+    {
+      "id": 56975502,
+      "login": "Trimutex",
+      "type": "User",
+      "location": null,
+      "contributions": 10
+    },
+    {
+      "id": 84153269,
+      "login": "alba4k",
+      "type": "User",
+      "location": null,
+      "contributions": 10
+    },
+    {
+      "id": 189074665,
+      "login": "EvilLary",
+      "type": "User",
+      "location": null,
+      "contributions": 10
+    },
+    {
+      "id": 70618504,
+      "login": "MikeWalrus",
+      "type": "User",
+      "location": null,
+      "contributions": 9
+    },
+    {
+      "id": 72200344,
+      "login": "aurelleb",
+      "type": "User",
+      "location": null,
+      "contributions": 9
+    },
+    {
+      "id": 64395218,
+      "login": "eriedaberrie",
+      "type": "User",
+      "location": null,
+      "contributions": 9
+    },
+    {
+      "id": 11485439,
+      "login": "q234rty",
+      "type": "User",
+      "location": null,
+      "contributions": 9
+    },
+    {
+      "id": 15348462,
+      "login": "njdom24",
+      "type": "User",
+      "location": null,
+      "contributions": 9
+    },
+    {
+      "id": 58082714,
+      "login": "scorpion-26",
+      "type": "User",
+      "location": null,
+      "contributions": 9
+    },
+    {
+      "id": 96357545,
+      "login": "ArchSav",
+      "type": "User",
+      "location": null,
+      "contributions": 9
+    },
+    {
+      "id": 74452129,
+      "login": "alyanser",
+      "type": "User",
+      "location": null,
+      "contributions": 9
+    },
+    {
+      "id": 16142343,
+      "login": "SebOuellette",
+      "type": "User",
+      "location": null,
+      "contributions": 9
+    },
+    {
+      "id": 12452738,
+      "login": "earboxer",
+      "type": "User",
+      "location": null,
+      "contributions": 8
+    },
+    {
+      "id": 326617346,
+      "login": "Pppp1116",
+      "type": "User",
+      "location": null,
+      "contributions": 8
+    },
+    {
+      "id": 39028343,
+      "login": "pdamianik",
+      "type": "User",
+      "location": null,
+      "contributions": 8
+    },
+    {
+      "id": 57995669,
+      "login": "Brumus14",
+      "type": "User",
+      "location": null,
+      "contributions": 8
+    },
+    {
+      "id": 169346573,
+      "login": "Honkazel",
+      "type": "User",
+      "location": null,
+      "contributions": 8
+    },
+    {
+      "id": 107314235,
+      "login": "Agent00Ming",
+      "type": "User",
+      "location": null,
+      "contributions": 8
+    },
+    {
+      "id": 61157623,
+      "login": "ErrorNoInternet",
+      "type": "User",
+      "location": null,
+      "contributions": 7
+    },
+    {
+      "id": 57067794,
+      "login": "imperishableSecret",
+      "type": "User",
+      "location": null,
+      "contributions": 7
+    },
+    {
+      "id": 51529891,
+      "login": "Truenya",
+      "type": "User",
+      "location": null,
+      "contributions": 7
+    },
+    {
+      "id": 62671086,
+      "login": "barrettruth",
+      "type": "User",
+      "location": null,
+      "contributions": 7
+    },
+    {
+      "id": 90825386,
+      "login": "lichie567",
+      "type": "User",
+      "location": null,
+      "contributions": 7
+    },
+    {
+      "id": 1551320,
+      "login": "awused",
+      "type": "User",
+      "location": null,
+      "contributions": 6
+    },
+    {
+      "id": 44374434,
+      "login": "FlafyDev",
+      "type": "User",
+      "location": null,
+      "contributions": 6
+    },
+    {
+      "id": 24315888,
+      "login": "khalid151",
+      "type": "User",
+      "location": null,
+      "contributions": 6
+    },
+    {
+      "id": 73414084,
+      "login": "zacoons",
+      "type": "User",
+      "location": null,
+      "contributions": 6
+    },
+    {
+      "id": 77217897,
+      "login": "shezdy",
+      "type": "User",
+      "location": null,
+      "contributions": 6
+    },
+    {
+      "id": 44318430,
+      "login": "rszyma",
+      "type": "User",
+      "location": null,
+      "contributions": 6
+    },
+    {
+      "id": 135810812,
+      "login": "izmyname",
+      "type": "User",
+      "location": null,
+      "contributions": 6
+    },
+    {
+      "id": 97237370,
+      "login": "end-4",
+      "type": "User",
+      "location": null,
+      "contributions": 6
+    },
+    {
+      "id": 34712108,
+      "login": "bea4dev",
+      "type": "User",
+      "location": null,
+      "contributions": 6
+    },
+    {
+      "id": 86376856,
+      "login": "bazuin-32",
+      "type": "User",
+      "location": null,
+      "contributions": 6
+    },
+    {
+      "id": 19875118,
+      "login": "SoSeDiK",
+      "type": "User",
+      "location": null,
+      "contributions": 6
+    },
+    {
+      "id": 46189100,
+      "login": "karaolidis",
+      "type": "User",
+      "location": null,
+      "contributions": 6
+    },
+    {
+      "id": 54133784,
+      "login": "CharlesEkkel",
+      "type": "User",
+      "location": null,
+      "contributions": 6
+    },
+    {
+      "id": 16320859,
+      "login": "tagattie",
+      "type": "User",
+      "location": null,
+      "contributions": 6
+    },
+    {
+      "id": 86860060,
+      "login": "The-Briel-Deal",
+      "type": "User",
+      "location": null,
+      "contributions": 6
+    },
+    {
+      "id": 15178513,
+      "login": "yavko",
+      "type": "User",
+      "location": null,
+      "contributions": 5
+    },
+    {
+      "id": 5070475,
+      "login": "alaricljs",
+      "type": "User",
+      "location": null,
+      "contributions": 5
+    },
+    {
+      "id": 130279855,
+      "login": "bvr-yr",
+      "type": "User",
+      "location": null,
+      "contributions": 5
+    },
+    {
+      "id": 1228306,
+      "login": "darkwater",
+      "type": "User",
+      "location": null,
+      "contributions": 5
+    },
+    {
+      "id": 34635040,
+      "login": "rtgiskard",
+      "type": "User",
+      "location": null,
+      "contributions": 5
+    },
+    {
+      "id": 233560364,
+      "login": "ssareta",
+      "type": "User",
+      "location": null,
+      "contributions": 5
+    },
+    {
+      "id": 578676,
+      "login": "matjam",
+      "type": "User",
+      "location": null,
+      "contributions": 5
+    },
+    {
+      "id": 24507901,
+      "login": "levnikmyskin",
+      "type": "User",
+      "location": null,
+      "contributions": 5
+    },
+    {
+      "id": 4948391,
+      "login": "cnt0",
+      "type": "User",
+      "location": null,
+      "contributions": 5
+    },
+    {
+      "id": 4149316,
+      "login": "nexec",
+      "type": "User",
+      "location": null,
+      "contributions": 5
+    },
+    {
+      "id": 25856103,
+      "login": "DDoSolitary",
+      "type": "User",
+      "location": null,
+      "contributions": 5
+    },
+    {
+      "id": 126392901,
+      "login": "Undeadamien",
+      "type": "User",
+      "location": null,
+      "contributions": 5
+    },
+    {
+      "id": 45296195,
+      "login": "zephvr",
+      "type": "User",
+      "location": null,
+      "contributions": 5
+    },
+    {
+      "id": 20902250,
+      "login": "ItsDrike",
+      "type": "User",
+      "location": null,
+      "contributions": 5
+    },
+    {
+      "id": 54236,
+      "login": "ElJeffe",
+      "type": "User",
+      "location": null,
+      "contributions": 5
+    },
+    {
+      "id": 31921487,
+      "login": "julianschuler",
+      "type": "User",
+      "location": null,
+      "contributions": 5
+    },
+    {
+      "id": 99272066,
+      "login": "b1tflyyyy",
+      "type": "User",
+      "location": null,
+      "contributions": 5
+    },
+    {
+      "id": 67406856,
+      "login": "Magniquick",
+      "type": "User",
+      "location": null,
+      "contributions": 5
+    }
+  ]
+}

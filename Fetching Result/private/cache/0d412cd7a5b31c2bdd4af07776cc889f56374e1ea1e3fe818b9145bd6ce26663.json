@@ -1,0 +1,202 @@
+{
+  "url": "https://api.github.com/repos/hyprwm/Hyprland/contributors?anon=false&page=5&per_page=100",
+  "fetched_at": "2026-11-15T04:18:59.210008+00:00",
+  "data": [
+    {
+      "id": 177150,
+      "login": "maxolasersquad",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 263208,
+      "login": "dedsm",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 17857925,
+      "login": "DavidLokison",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 65901588,
+      "login": "dlealmt",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 144502025,
+      "login": "denisetiya",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 199635,
+      "login": "tremby",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 25491240,
+      "login": "BraveMole",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 25839757,
+      "login": "BeauTaapken",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 82159958,
+      "login": "itsbehzad",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 1482768,
+      "login": "asbachb",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 35687881,
+      "login": "muellerbernd",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 1747359,
+      "login": "Thaodan",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 66535696,
+      "login": "Blackilykat",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 57272391,
+      "login": "SimoneFelici",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 7968557,
+      "login": "Brandtweary",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 52867955,
+      "login": "BlueZeeKing",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 69462234,
+      "login": "brodi1",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 13324249,
+      "login": "bk304",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 92696705,
+      "login": "Jakenv",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 51231053,
+      "login": "CactiChameleon9",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 1869379,
+      "login": "ideasman42",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 45462997,
+      "login": "yungcxn",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 38118922,
+      "login": "Isoheptane",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 43247023,
+      "login": "raluvy95",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 57436035,
+      "login": "ChristianFredrikJohnsen",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 1436960,
+      "login": "hrdinka",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 674705,
+      "login": "atomicptr",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    },
+    {
+      "id": 98046668,
+      "login": "chooisfox",
+      "type": "User",
+      "location": null,
+      "contributions": 1
+    }
+  ]
+}

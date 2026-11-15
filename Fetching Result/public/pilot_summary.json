@@ -1,0 +1,117 @@
+{
+  "output_dir": "C:\\Kuliah General\\ansosmed\\tubes\\code\\hasil_repo_linux",
+  "status": "completed_bounded_sample",
+  "stop_reason": null,
+  "execution_started_at": "2026-11-15T04:18:48.177147+00:00",
+  "run_started_at": "2026-11-15T04:18:48.175144+00:00",
+  "last_execution_finished_at": "2026-11-15T04:18:59.503047+00:00",
+  "seed_profiles_valid": 0,
+  "developer_seed_search_used": false,
+  "repositories_selected": 3,
+  "search_total": null,
+  "seed_search_finished": true,
+  "repos_completed": 3,
+  "repos_partial": 0,
+  "owners_completed": 0,
+  "nodes": 873,
+  "edges": 162369,
+  "isolates": 0,
+  "density": 0.4265818594533245,
+  "pilot_50_nodes": true,
+  "minimum_200_nodes_500_edges": true,
+  "new_http_requests": 14,
+  "cache_hits": 0,
+  "last_rate_limit_remaining": "4975",
+  "warnings": [],
+  "repo_contributor_distribution": {
+    "354": 1,
+    "139": 1,
+    "428": 1
+  },
+  "sampling_strategy": "explicit_repos",
+  "scope": "global",
+  "location_collection_enabled": false,
+  "target_repositories": [
+    "linuxmint/cinnamon",
+    "linuxmint/nemo",
+    "hyprwm/Hyprland"
+  ],
+  "repository_summary": [
+    {
+      "repository": "linuxmint/cinnamon",
+      "language": "JavaScript",
+      "license_spdx": "GPL-2.0",
+      "collection_complete": true,
+      "developer_nodes": 354,
+      "within_repo_pairs": 62481
+    },
+    {
+      "repository": "linuxmint/nemo",
+      "language": "C",
+      "license_spdx": "GPL-2.0",
+      "collection_complete": true,
+      "developer_nodes": 139,
+      "within_repo_pairs": 9591
+    },
+    {
+      "repository": "hyprwm/Hyprland",
+      "language": "C++",
+      "license_spdx": "BSD-3-Clause",
+      "collection_complete": true,
+      "developer_nodes": 428,
+      "within_repo_pairs": 91378
+    }
+  ],
+  "top_degree_pseudonyms": [
+    {
+      "id": "DEV_0367",
+      "degree": 780
+    },
+    {
+      "id": "DEV_0022",
+      "degree": 445
+    },
+    {
+      "id": "DEV_0025",
+      "degree": 445
+    },
+    {
+      "id": "DEV_0044",
+      "degree": 445
+    },
+    {
+      "id": "DEV_0060",
+      "degree": 445
+    },
+    {
+      "id": "DEV_0073",
+      "degree": 445
+    },
+    {
+      "id": "DEV_0074",
+      "degree": 445
+    },
+    {
+      "id": "DEV_0095",
+      "degree": 445
+    },
+    {
+      "id": "DEV_0098",
+      "degree": 445
+    },
+    {
+      "id": "DEV_0118",
+      "degree": 445
+    }
+  ],
+  "limitations": [
+    "Bukan sampel acak atau sensus global. Repo eksplisit dipilih purposif; strategi berbasis seed dapat bias ke akun populer.",
+    "Tidak ada filter lokasi. Cakupan global tidak membuktikan keterwakilan setiap negara; negara tidak disimpulkan dari nama akun.",
+    "Repo dipilih sesuai strategi pada design. Mode explicit_repos tidak menggunakan seed developer; batas total repo tetap berlaku.",
+    "Lisensi mengikuti allowlist dan harus ditinjau jika tidak dikenali.",
+    "Repo tanpa bahasa terdeteksi dikeluarkan; ini proksi proyek perangkat lunak.",
+    "Riwayat kontributor bukan periode kontribusi tertentu atau komunikasi langsung; repo besar otomatis membentuk clique pada proyeksi developer.",
+    "Cache lintas eksekusi membentuk jendela pengambilan, bukan satu waktu simultan.",
+    "Pseudonimisasi bukan anonimisasi sempurna; ID lokal dapat berubah jika sampel bertambah."
+  ]
+}

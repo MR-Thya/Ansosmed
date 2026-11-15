@@ -1,0 +1,18 @@
+{
+  "url": "https://api.github.com/repos/linuxmint/nemo",
+  "fetched_at": "2026-11-15T04:18:49.188013+00:00",
+  "data": {
+    "id": 5099405,
+    "full_name": "linuxmint/nemo",
+    "fork": false,
+    "private": false,
+    "archived": false,
+    "language": "C",
+    "size": 21076,
+    "html_url": "https://github.com/linuxmint/nemo",
+    "created_at": "2012-07-18T17:22:28Z",
+    "pushed_at": "2026-11-15T03:43:10Z",
+    "default_branch": "master",
+    "license_spdx": "GPL-2.0"
+  }
+}
